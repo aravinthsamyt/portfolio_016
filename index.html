@@ -15,8 +15,6 @@
 </head>
 <body class="dark">
 
-
-
 <!-- INTRO TITLE CARD -->
 <div id="titleCard" class="title-card">
   <picture class="title-card-picture">
@@ -93,13 +91,13 @@
       <div class="badge"><span class="dot"></span> Available for work</div>
       <h1 class="hero-title">Hi, I'm Aravinth Samy</h1>
       <div class="typewriter mono"><span id="typed"></span><span class="cursor">|</span></div>
-      <p class="hero-desc">I build scalable full-stack web applications with clean code and modern design.
-Turning ideas into fast, responsive, and user-friendly digital experiences.</p>
-        <p class="hero-desc">Currently pursuing <span class="be">BE in Electronics and Communication Engineering</span> at Kongu Engineering College.</p>
+      <p class="hero-desc">I design and build clean, thoughtful digital experiences with scalable full-stack web applications.</p>
+      <p class="hero-desc">Currently pursuing <span class="be">BE in Electronics and Communication Engineering</span> at Kongu Engineering College.</p>
       <div class="cta-row">
         <a href="#projects" class="btn btn-primary">View My Work <i class="icon-arrow-down"></i></a>
         <a href="#contact" class="btn btn-outline">Get in Touch</a>
       </div>
+      <p id="particleIntroError" class="hero-desc" aria-live="polite" hidden></p>
       <div class="socials">
         
         <a href="https://www.linkedin.com/in/aravinthsamyt/" target="_blank" rel="noreferrer" class="icon-btn" aria-label="LinkedIn"><i class="ri-linkedin-fill"></i></a>
@@ -110,24 +108,14 @@ Turning ideas into fast, responsive, and user-friendly digital experiences.</p>
       </div>
     </div>
     <div class="reveal-right hero-image-wrap">
-      <div class="float">
-        <div class="image-glow"></div>
-        <div class="image-frame glass">
-          <img src="assets/aravinth_professional2.jpeg" alt="Aravinth Samy, MERN stack developer" />
-        </div>
-        <div class="floating-card bottom-left mono">
-          <div class="muted">&lt;status&gt;</div>
-          <div class="accent">building cool stuff</div>
-        </div>
-        <div class="floating-card top-right mono">
-          <div class="muted">months_exp</div>
-          <div class="accent big">5+</div>
-        </div>
+      <div class="hero-particle-wrap">
+        <canvas id="heroParticlePortrait" class="hero-particle-canvas" role="img" aria-label="Portrait of Aravinth Samy forming from particles"></canvas>
       </div>
     </div>
   </div>
 </section>
 
+<div id="portfolioSections">
 <!-- ABOUT -->
 <section id="about" class="section">
   <div class="container">
@@ -271,9 +259,10 @@ Turning ideas into fast, responsive, and user-friendly digital experiences.</p>
     <div id="toast" class="toast hidden"></div>
   </div>
 </section>
+</div>
 </main>
 
-<footer class="footer">
+<footer id="siteFooter" class="footer">
   <div class="container footer-shell glass">
     <div class="footer-grid">
       <div class="footer-brand-block">
@@ -335,5 +324,6 @@ Turning ideas into fast, responsive, and user-friendly digital experiences.</p>
 </footer>
 
 <script src="script.js"></script>
+<script type="module" src="particle-portrait.js"></script>
 </body>
 </html>

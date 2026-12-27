@@ -74,7 +74,7 @@ menuToggle.addEventListener('click', () => mobileMenu.classList.toggle('hidden')
 // ===== Reveal on scroll =====
 const revealObs = new IntersectionObserver((entries) => {
   entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObs.unobserve(e.target); } });
-}, { threshold: 0.15 });
+}, { rootMargin: '-10% 0px -10% 0px', threshold: 0.15 });
 document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => revealObs.observe(el));
 
 // ===== Skills =====
